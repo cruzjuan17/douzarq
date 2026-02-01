@@ -1,0 +1,5 @@
+{
+  "name": "Asmobius Interaction Prototype",
+  "description": "A high-fidelity replication of the Asmobius architectural website interaction, featuring inertial horizontal navigation, zero vertical scroll, and minimalist Japanese aesthetics.",
+  "requestFramePermissions": []
+}
